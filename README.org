@@ -4,7 +4,7 @@ WebSocket server/client implementation for Common Lisp
 
 |---------+------------------------------------------------------------------|
 | source  | git:https://github.com/fukamachi/websocket-driver.git            |
-| commit  | 137e313                                                          |
+| commit  | a60c57c                                                          |
 | systems | websocket-driver websocket-driver-client websocket-driver-server |
 |---------+------------------------------------------------------------------|
  
